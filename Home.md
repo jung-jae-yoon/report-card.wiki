@@ -23,8 +23,6 @@
 
 ### [프로젝트 소개]
 
-![![corona-cli-logo.jpg](/2020-2-OSS-2/assets/img/corona-cli-logo.jpg)  ](![corona-cli-logo.jpg.png](/2020-2-OSS-2/assets/img/corona-cli-logo.jpg)  )
-
 corona-cli
 
 2020년 전세계적으로 큰 영향력을 끼치고 있는 코로나 바이러스 (COVID-19)의 현황을 믿을 수 있는 보건 기구의 통계를 통해 표나 그래프의 형태로 제공합니다.
